@@ -1,0 +1,9 @@
+Resources for Ticket Table
+Resource Name | Description | Request Type| Parameters| Access Level
+--------------|-------------|-------------|-----------|-------------
+create|Creates a new support ticket.|POST|description|all
+list|Lists all tickets a user has created, or is in charge of (for consultants and managers).|GET|NA|all
+view|Views the details of a specific ticket.|GET|ticketID|all
+change_status|Changes the status of a ticket (e.g. is completed).|POST|ticketID, newstatus|consultant or above.
+assign_consultant|Assigns a consultant to the ticket.|POST|ticketID, consultantID| manager or above.
+delete|Deletes a ticket.|POST|ticketID|admin
