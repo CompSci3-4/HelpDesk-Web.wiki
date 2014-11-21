@@ -1,4 +1,5 @@
-Resources for Ticket Table
+# Resources for Ticket Table
+
 Resource Name | Description | Request Type| Parameters| Access Level
 --------------|-------------|-------------|-----------|-------------
 create|Creates a new support ticket.|POST|description|all
