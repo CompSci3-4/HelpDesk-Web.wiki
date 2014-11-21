@@ -16,3 +16,11 @@ Resource Name|Description|Request Type|Parameters|Access Level
 list|Lists all the messages associated with a certain ticket.|GET|ticketID|all
 view|Views the details of a specific message.|GET|messageID|all
 send|Sends a new message to the people associated with a ticket.|POST|ticketID, message|all.
+
+#Resources for User Table
+
+Resource Name|Description|Request Type|Parameters|Access Level
+-------------|----------|-------------|----------|-------------
+list|Returns a list of users.|GET|NA|consultant or above.
+view|Views details of a specific user.|GET|userID|consultant or above.
+set_position|changes the position of the user.|POST|userID, position|admin
