@@ -9,3 +9,10 @@ change_status|Changes the status of a ticket (e.g. is completed).|POST|ticketID,
 assign_consultant|Assigns a consultant to the ticket.|POST|ticketID, consultantID| manager or above.
 delete|Deletes a ticket.|POST|ticketID|admin
 
+# Resources for Message Table
+
+Resource Name|Description|Request Type|Parameters|Access Level
+-------------|----------|-------------|----------|-------------
+list|Lists all the messages associated with a certain ticket.|GET|ticketID|all
+view|Views the details of a specific message.|GET|messageID|all
+send|Sends a new message to the people associated with a ticket.|POST|ticketID, message|all.
