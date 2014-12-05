@@ -1,26 +1,110 @@
-# Resources for Ticket Table
+<h1>Resources for Ticket Table</h1>
+<table>
+    <th>Resource Name</th>
+    <th>Description</th>
+    <th>Request Type</th>
+    <th>Parameters</th>
+    <th>Access Level</th>
+    <tr>
+        <td>create</td>
+        <td>Creates a new support ticket.</td>
+        <td>POST</td>
+        <td>description</td>
+        <td>all</td>
+    </tr>
+    <tr>
+        <td>list</td>
+        <td>Lists all tickets a user has created, or is in charge of (for consultants and managers).</td>
+        <td>GET</td>
+        <td>NA</td>
+        <td>all</td>
+    </tr>
+    <tr>
+        <td>view</td>
+        <td>Views the details of a specific ticket.</td>
+        <td>GET</td>
+        <td>ticketID</td>
+        <td>all</td>
+    </tr>
+    <tr>
+        <td>change_status</td>
+        <td>Changes the status of a ticket (e.g. is completed).</td>
+        <td>POST</td>
+        <td>ticketID, newstatus</td>
+        <td>consultant or above.</td>
+    </tr>
+    <tr>
+        <td>assign_consultant</td>
+        <td>Assigns a consultant to the ticket.</td>
+        <td>POST</td>
+        <td>ticketID, consultantID</td>
+        <td>manager or above.</td>
+    </tr>
+    <tr>
+        <td>delete</td>
+        <td>Deletes a ticket.</td>
+        <td>POST</td>
+        <td>ticketID</td>
+        <td>admin</td>
+    </tr>
+</table>
 
-Resource Name | Description | Request Type| Parameters| Access Level
---------------|-------------|-------------|-----------|-------------
-create|Creates a new support ticket.|POST|description|all
-list|Lists all tickets a user has created, or is in charge of (for consultants and managers).|GET|NA|all
-view|Views the details of a specific ticket.|GET|ticketID|all
-change_status|Changes the status of a ticket (e.g. is completed).|POST|ticketID, newstatus|consultant or above.
-assign_consultant|Assigns a consultant to the ticket.|POST|ticketID, consultantID| manager or above.
-delete|Deletes a ticket.|POST|ticketID|admin
+<h1>Resources for Message Table</h1>
+<table>
+    <th>Resource Name</th>
+    <th>Description</th>
+    <th>Request Type</th>
+    <th>Parameters</th>
+    <th>Access Level</th>
+    <tr>
+        <td>list</td>
+        <td>Lists all messages associated with a certain ticket.</td>
+        <td>GET</td>
+        <td>NA</td>
+        <td>all</td>
+    </tr>
+    <tr>
+        <td>view</td>
+        <td>Views the details of a specific message.</td>
+        <td>GET</td>
+        <td>messageID</td>
+        <td>all</td>
+    </tr>
+    <tr>
+        <td>send</td>
+        <td>Sends a new message to the people associated with a ticket.</td>
+        <td>POST</td>
+        <td>ticketID, message</td>
+        <td>all</td>
+    </tr>
+</table>
 
-# Resources for Message Table
-
-Resource Name|Description|Request Type|Parameters|Access Level
--------------|----------|-------------|----------|-------------
-list|Lists all the messages associated with a certain ticket.|GET|ticketID|all
-view|Views the details of a specific message.|GET|messageID|all
-send|Sends a new message to the people associated with a ticket.|POST|ticketID, message|all.
-
-#Resources for User Table
-
-Resource Name|Description|Request Type|Parameters|Access Level
--------------|----------|-------------|----------|-------------
-list|Returns a list of users.|GET|NA|consultant or above.
-view|Views details of a specific user.|GET|userID|consultant or above.
-set_position|changes the position of the user.|POST|userID, position|admin
+<h1>Resources for User Table</h1>
+<table>
+    <th>Resource Name</th>
+    <th>Description</th>
+    <th>Request Type</th>
+    <th>Parameters</th>
+    <th>Access Level</th>
+    <tr>
+        <td>list</td>
+        <td>Returns a list of users.</td>
+        <td>GET</td>
+        <td>NA</td>
+        <td>consultant or above.</td>
+    </tr>
+    <tr>
+        <td>view</td>
+        <td>Views the details of a specific user.</td>
+        <td>GET</td>
+        <td>messageID</td>
+        <td>all</td>
+    </tr>
+    <tr>
+        <td>set_position</td>
+        <td>Changes the position of the user.</td>
+        <td>POST</td>
+        <td>userID, message</td>
+        <td>admin</td>
+    </tr>
+</table>
