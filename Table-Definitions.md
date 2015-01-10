@@ -8,7 +8,7 @@
         <td>id</td>
         <td>The user's unique id.</td>
         <td>int</td>
-        <td>PRIMARY KEY</td>
+        <td>PRIMARY KEY AUTO_INCREMENT</td>
     </tr>
     <tr>
         <td>first</td>
@@ -52,7 +52,7 @@
         <td>id</td>
         <td>The ticket's unique id.</td>
         <td>int</td>
-        <td>PRIMARY KEY</td>
+        <td>PRIMARY KEY AUTO_INCREMENT</td>
     </tr>
     <tr>
         <td>user</td>
@@ -102,7 +102,7 @@
         <td>id</td>
         <td>The unique ID of the message.</td>
         <td>int</td>
-        <td>PRIMARY KEY</td>
+        <td>PRIMARY KEY AUTO_INCREMENT</td>
     </tr>
     <tr>
         <td>ticket</td>
@@ -134,7 +134,7 @@
         <td>id</td>
         <td>The unique ID of the status code.</td>
         <td>int</td>
-        <td>PRIMARY KEY</td>
+        <td>PRIMARY KEY AUTO_INCREMENT</td>
     </tr>
     <tr>
         <td>name</td>
@@ -154,7 +154,7 @@
         <td>id</td>
         <td>The unique ID of the position.</td>
         <td>int</td>
-        <td>PRIMARY KEY</td>
+        <td>PRIMARY KEY AUTO_INCREMENT</td>
     </tr>
     <tr>
         <td>title</td>
