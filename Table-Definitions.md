@@ -87,8 +87,8 @@
     <tr>
         <td>date</td>
         <td>The date and time the ticket was created.</td>
-        <td>datetime</td>
-        <td>NOT NULL</td>
+        <td>timestamp</td>
+        <td>DEFAULT CURRENT_TIMESTAMP</td>
     </tr>
 </table>
 
@@ -119,8 +119,8 @@
     <tr>
         <td>date</td>
         <td>The date and time the message was sent.</td>
-        <td>datetime</td>
-        <td>NOT NULL</td>
+        <td>timestamp</td>
+        <td>DEFAULT CURRENT_TIMESTAMP</td>
     </tr>
 </table>
 
