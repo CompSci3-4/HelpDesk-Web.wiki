@@ -11,7 +11,7 @@
     <th>Output Type</th>
     <th>Access Level</th>
     <tr>
-        <td>create</td>
+        <td>create (DONE)</td>
         <td>Creates a new support ticket.</td>
         <td>POST</td>
         <td>description</td>
