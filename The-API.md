@@ -72,7 +72,7 @@
         <td>list</td>
         <td>Lists all messages associated with a certain ticket.</td>
         <td>GET</td>
-        <td>Ticket</td>
+        <td>ticketID</td>
         <td>HTML</td>
         <td>all</td>
     </tr>
